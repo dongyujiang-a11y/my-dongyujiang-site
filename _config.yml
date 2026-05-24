@@ -2,16 +2,16 @@
 # https://telar.org
 
 # Site Settings
-title: "Telar"
-description: "Telar (Spanish for 'loom') is a static site generator built on Jekyll that weaves together IIIF images, text, and layered contextual information into interactive digital narrative exhibitions. <a href='https://github.com/UCSB-AMPLab/telar'>Telar</a> is a project of <a href='https://neogranadina.org'>Neogranadina</a>, the <a href='https://ampl.clair.ucsb.edu/'>UCSB Archives, Memory, and Preservation Lab</a>, and the <a href='https://liberalarts.utexas.edu/history/'>UT Archives, Mapping, and Pedagogy Lab</a>."
+title: "Discovering Love at UCSB: Scales of Connection"
+description: "Welcome to "Discovering Love at UCSB." In a high-stress academic environment, how does love manifest? Through my field observations, I discovered that love here is not merely a passive romantic emotion, but an intentional practice of community care. From the intimate peer mentorship in the library to cohesive student gatherings at Storke Tower, this exhibition explores how shared physical spaces transform isolated challenges into collective emotional resilience."
 url: "https://dongyujiang-a11y.github.io"
 baseurl: "/my-dongyujiang-site"
-author: ""
-email: ""
+author: "Dongyu Jiang"
+email: "dongyujiang@ucsb.edu"
 telar_theme: "trama" # Options: trama, paisajes, neogranadina, santa-barbara, austin, or custom
 logo: ""
-telar_language: "en" # Options: "en" (English), "es" (Español)
-collection_mode: false # Set to true to show objects first with large thumbnails and stories below with small thumbnails (collection-first homepage)
+telar_language: en
+collection_mode: false
 
 # Story Interface Settings
 story_interface:
@@ -30,7 +30,7 @@ collection_interface:
 # Story Protection (optional)
 # Stories with protected=yes in project.csv will be encrypted.
 # Viewers need this key to unlock protected stories.
-story_key: "test"
+story_key: Love as an intentional practice of community care
 
 # Google Sheets Integration (optional)
 # Manage content via Google Sheets instead of editing CSV files directly.
